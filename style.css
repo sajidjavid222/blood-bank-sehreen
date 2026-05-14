@@ -1,0 +1,70 @@
+/* Yeh hamara basic CSS file hai jisse website thodi neat aur clean lage */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    width: 50%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 5px grey;
+}
+
+input, select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button, .btn {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+button:hover, .btn:hover {
+    background-color: darkred;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 10px;
+}
+.student-info {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px auto;
+            width: 70%;
+            text-align: left;
+            border: 1px solid #ddd;
+            box-shadow: 1px 1px 4px rgba(0,0,0,0.1);
+        }
+    .student-info p {
+            margin: 8px 0;
+            font-size: 16px;
+            color: #333;
+        }
+        .student-info b {
+            color: #b30000; /* Dark red color fields ko highlight karne ke liye */
+        }
